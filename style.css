@@ -1,0 +1,68 @@
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: #f8f9fa;
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 8px;
+    }
+    .sub {
+      color: #64748b;
+    }
+    article {
+      background: #fff;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,.05);
+      margin-top: 40px;
+    }
+    h2 {
+      color: #3b826d;
+      margin-top: 0;
+    }
+    .hero-img {
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 24px;
+      box-shadow: 0 4px 10px rgba(0,0,0,.08);
+    }
+    .donate-block {
+      text-align: center;
+      margin-top: 32px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 32px;
+      background: #e8843c;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: background .2s;
+    }
+    .btn:hover {
+      background: #c96a25;
+    }
+    .btn-note {
+      display: block;
+      margin-top: 10px;
+      font-size: .9rem;
+      color: #94a3b8;
+      font-style: italic;
+    }
+    footer {
+      margin-top: 60px;
+      font-size: .9rem;
+      color: #94a3b8;
+      text-align: center;
+    }
